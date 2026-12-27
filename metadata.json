@@ -1,0 +1,6 @@
+{
+  "name": "ASRD",
+  "description": "基于 Google Maps 的增强语音导航应用，支持高德风格的红绿灯读秒播报与精细车道级变道语音指引。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

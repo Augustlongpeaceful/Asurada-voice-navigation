@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ASRD</string>
+    <string name="tab_map">地图导航</string>
+    <string name="tab_vision">视觉识别</string>
+    <string name="tab_voice">语音播报</string>
+    <string name="tab_settings">设置</string>
+    <string name="search_placeholder">搜索目的地或选择体验路线</string>
+    <string name="mode_demo_badge">演示模式</string>
+    <string name="mode_google_badge">Google 地图</string>
+    <string name="mode_vector_badge">高清矢量地图</string>
+    <string name="exit_nav">退出</string>
+    <string name="voice_muted">已静音</string>
+    <string name="voice_on">播报中</string>
+    <string name="start_demo_nav">开始导航</string>
+    <string name="content_desc_locate">定位到当前位置</string>
+    <string name="content_desc_theme">切换白天或深色车机模式</string>
+    <string name="content_desc_voice">开关语音播报</string>
+    <string name="content_desc_play_pause">暂停或继续模拟</string>
+    <string name="content_desc_next_event">跳至下一路口</string>
+    <string name="content_desc_replay">重新播报</string>
+    <string name="content_desc_clear_logs">清空播报日志</string>
+    <string name="content_desc_turn_arrow">转向指引箭头</string>
+</resources>
